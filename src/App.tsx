@@ -178,7 +178,7 @@ export default function App() {
               <div style={{ fontSize:11, fontWeight:800, color:"#3b82f6", textTransform:"uppercase", letterSpacing:1.5, marginBottom:8, paddingBottom:5, borderBottom:"1px solid #0f2040" }}>
                 {date}
               </div>
-              {games.map(g => {
+              {(games as any[]).map((g: any) => {
                 const chosen = realResults[g.num];
                 const isDone = !!chosen;
                 const isActive = activeGame === g.num;
